@@ -2,6 +2,7 @@ name = "Saint's Dragons"
 description = "Dragons that hatch, grow, fly and fight, with their own nests and loot."
 license = "MIT"
 dependencies = []
+icon = "https://cdn.modrinth.com/data/rjcsjwEU/892161751d6ab8283a8bdf3aae1889a0570d1f27_96.webp"  # linked, not re-hosted: the art is All Rights Reserved
 
 [original]
 name = "Saint's Dragons"

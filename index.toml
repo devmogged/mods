@@ -11,6 +11,7 @@ original = "Saint's Dragons 0.9.88"
 minecraft = "1.20.1"
 upstream = "https://modrinth.com/mod/saints-dragons"
 dependencies = []
+icon = "https://cdn.modrinth.com/data/rjcsjwEU/892161751d6ab8283a8bdf3aae1889a0570d1f27_96.webp"
 download = "https://github.com/devmogged/mods/releases/download/saints-dragons-v0.1.0/saints-dragons-0.1.0.mmc"
 sha256 = "a7d7fd52b518c878f78e7c91ca1a505cf9f76a18fd73bbde4e4078e33957c7da"
 size = 4077037

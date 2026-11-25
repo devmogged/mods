@@ -30,6 +30,7 @@ name = "Saint's Dragons"
 description = "Dragons that hatch, grow, fly and fight, with their own nests and loot."
 license = "MIT"                 # the port's code license (the original's)
 dependencies = []               # ids of other mods here; the app installs them too
+icon = "https://cdn.modrinth.com/..."  # optional: link the original's icon when its art can't be re-hosted
 
 [original]
 name = "Saint's Dragons"
@@ -61,5 +62,5 @@ One `[[mods]]` table per published mod. The app verifies each download against `
 | `kind` | `drop-in`: a `.mmc` file |
 | `original`, `minecraft`, `upstream` | the ported release, its Minecraft version, its page |
 | `dependencies` | mod ids installed along with it |
-| `icon` | URL of `icon.png`, if there is one |
+| `icon` | `icon` from mod.toml, else the URL of `icon.png`, if there is one |
 | `download`, `sha256`, `size` | the released `.mmc` |

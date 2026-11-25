@@ -125,8 +125,9 @@ def index(out):
             "minecraft": original.get("minecraft"),
             "upstream": original.get("url"),
             "dependencies": listing.get("dependencies", []),
-            "icon": f"https://raw.githubusercontent.com/{REPO}/main/mods/{mod_id}/icon.png"
-            if (folder / "icon.png").is_file() else None,
+            # A linked icon (the original's page) is for art we may show but not re-host.
+            "icon": listing.get("icon") or (f"https://raw.githubusercontent.com/{REPO}/main/mods/{mod_id}/icon.png"
+            if (folder / "icon.png").is_file() else None),
             "download": f"https://github.com/{REPO}/releases/download/{tag(mod_id, version)}/{file}",
             "sha256": sha256,
             "size": size,
